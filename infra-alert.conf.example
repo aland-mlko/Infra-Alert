@@ -1,0 +1,17 @@
+# /etc/infra-alert.conf  (chmod 600, owned by root: it contains the SMTP password)
+# Sourced by infra-alert.sh as shell code. Any variable from the script's
+# CONFIGURATION block can be overridden here.
+
+THRESHOLD=70
+COOLDOWN_MIN=50
+
+SMTP_URL="smtp://smtp.example.com:587"
+SMTP_STARTTLS=true
+SMTP_USER="alerts@example.com"
+SMTP_PASS="change-me"
+SMTP_INSECURE=false
+
+MAIL_FROM="alerts@example.com"
+MAIL_TO="ops@example.com oncall@example.com"
+
+CHECK_GITLAB=false
